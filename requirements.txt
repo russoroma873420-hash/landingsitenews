@@ -1,0 +1,8 @@
+aiogram==3.28.2
+fastapi==0.136.1
+uvicorn[standard]==0.47.0
+python-dotenv==1.2.2
+pydantic==2.13.4
+pydantic-settings==2.14.1
+httpx==0.28.1
+aiosqlite>=0.20.0
